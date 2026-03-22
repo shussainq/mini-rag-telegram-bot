@@ -19,7 +19,7 @@ app.py  ──► /ask, /help, /start, /history handlers
 rag_engine.py
   ├── SentenceTransformer (all-MiniLM-L6-v2) → Embed query & chunks
   ├── SQLite DB (db/embeddings.db)            → Store & search embeddings
-  └── Ollama / Mistral (local LLM)            → Generate grounded answer
+  └── Ollama / llama3.2:1b (local LLM)            → Generate grounded answer
       │
       ▼
 Reply sent back to Telegram user
@@ -35,7 +35,7 @@ Reply sent back to Telegram user
 
 ### 1. Pull the LLM model (once)
 ```bash
-ollama pull mistral
+ollama pull llama3.2:1b
 ```
 
 ### 2. Install Python dependencies
@@ -88,7 +88,7 @@ Search your bot's username → press Start → try the commands below!
 | Component | Model | Size |
 |---|---|---|
 | Embeddings | `all-MiniLM-L6-v2` (sentence-transformers) | ~80 MB |
-| LLM | `mistral` via Ollama (runs locally) | ~4 GB |
+| LLM | `llama3.2:1b` via Ollama (runs locally) | ~4 GB |
 
 > No OpenAI API key required — 100% local!
 
