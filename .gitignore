@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases
+db/
+*.db
+*.sqlite3
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Very large files (GitHub blocks >100MB)
+Demo_vedio.mp4
+*.mp4
+*.mov
+*.zip
